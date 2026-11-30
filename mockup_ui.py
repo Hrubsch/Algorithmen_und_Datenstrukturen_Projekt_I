@@ -57,7 +57,7 @@ elif menu == "Nutzer-Verwaltung":
         {"E-Mail (ID)": "anna.schmidt@mci.edu", "Name": "Anna Schmidt"},
     ])
 
-# 3. USE CASE: RESERVIERUNGS-SYSTEM (Vorschau Case Study II)
+# 3. USE CASE: RESERVIERUNGS-SYSTEM 
 elif menu == "Reservierungen":
     st.header("Reservierungs-System")
     st.selectbox("Gerät auswählen", ["101 - Desktop -PC", "102 - Beamer"])
@@ -65,5 +65,13 @@ elif menu == "Reservierungen":
     col1, col2 = st.columns(2)
     col1.date_input("Startdatum")
     col2.date_input("Enddatum")
-    st.button("Reservierung eintragen")
+    st.button("Reservierung eintragen") 
 
+    # 4. USE CASE: WARTUNGS-MANAGEMENT 
+elif menu == "Wartungs-Management":
+    st.header("Wartungs-Management & Quartalskosten")
+    st.metric(label="Geschätzte Wartungskosten (Q1 2027)", value="450,00 €")
+    st.table([
+        {"Gerät": "Desktop - PC", "Nächste Wartung": "2026-12-15", "Kosten": "300,00 €"},
+        {"Gerät": "Beamer", "Nächste Wartung": "2027-01-10", "Kosten": "150,00 €"},
+    ])
