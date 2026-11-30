@@ -1,0 +1,25 @@
+# Case Study I – Geräte-Verwaltung an einer Hochschule
+
+Webanwendung zur Verwaltung von Hochschulgeräten (z. B. 3D-Drucker, Laser-Cutter,...) und verantwortlichen Nutzern durch einen Administrator.
+
+**Teammitglieder:**
+* Louis Hentschel
+* Julian Hrubesch
+
+
+
+## Projektstruktur & Architektur
+
+Das Projekt folgt einer 3-Schichten-Architektur:
+1. **User-Interface (`streamlit`):** Weboberfläche zur Eingabe und Anzeige der Daten (`mockup_ui.py`, `main.py`)
+2. **Business Logic:** Klassen `User` und `Device` zur Datenverarbeitung
+3. **Datenbank (`tinydb`):** Lokale Speicherung der Nutzer- und Gerätedaten
+
+
+
+## Installation und Setup (Windows PowerShell)
+
+1. **Repository klonen:**
+   ```powershell
+   git clone [https://github.com/Hrubsch/Algorithmen_und_Datenstrukturen_Projekt_I.git](https://github.com/Hrubsch/Algorithmen_und_Datenstrukturen_Projekt_I.git)
+   cd Algorithmen_und_Datenstrukturen_Projekt_I
